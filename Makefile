@@ -9,7 +9,7 @@ include config.mk
 SERVEUR_DEFAUT := $(SERVEUR_IP):$(SERVEUR_PORT)
 # Version affichée sur l'écran de connexion (celle de la release GitHub) ; pc/belote_lan.py
 # porte la même (VERSION, vérifiée par les tests).
-VERSION := 2.0
+VERSION := 2.1
 # Langue au démarrage (F1 la change sur l'écran de connexion) : 0 FR, 1 EN, 2 DE, 3 ES.
 LANGUE ?= 0
 PRG := build/belote_lan.prg

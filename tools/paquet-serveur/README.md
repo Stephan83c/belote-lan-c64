@@ -41,6 +41,8 @@ Options:
 | `--salons` | 9 | Number of rooms (4-seat tables), 1 to 9. |
 | `--max-connexions` | 64 | Open connections at most, in all; the next ones get ERR TABLE PLEINE. |
 | `--max-par-ip` | 8 | Open connections at most from one IP address (4 C64s behind one router fit). |
+| `--pimc` | 2 | Processes computing the bots' card play (Monte Carlo); 0: simple strategy only. |
+| `--sans-styles` | | Bots without a style, all named BOT (as in v2.0). |
 
 ## 3. Check
 

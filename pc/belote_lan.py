@@ -26,7 +26,7 @@ import time
 import unicodedata
 from pathlib import Path
 
-VERSION = "2.0"
+VERSION = "2.1"
 SERVEUR_DEFAUT = "boombass.net"
 PORT_DEFAUT = 6464
 LARGEUR, HAUTEUR = 80, 24

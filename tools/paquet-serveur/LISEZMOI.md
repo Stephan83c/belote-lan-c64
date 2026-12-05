@@ -41,6 +41,8 @@ Options :
 | `--salons` | 9 | Nombre de salons (tables de 4 places), de 1 à 9. |
 | `--max-connexions` | 64 | Connexions ouvertes au plus, en tout ; les suivantes reçoivent ERR TABLE PLEINE. |
 | `--max-par-ip` | 8 | Connexions ouvertes au plus depuis une même adresse IP (4 C64 derrière une box passent). |
+| `--pimc` | 2 | Processus de calcul des bots (jeu de la carte par Monte-Carlo) ; 0 : stratégie simple seulement. |
+| `--sans-styles` | | Bots sans style, tous nommés BOT (comme en v2.0). |
 
 ## 3. Vérifier
 
